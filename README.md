@@ -1,6 +1,6 @@
 <div align="center">
 
-# 陈宏旭 · Doupi
+# 豆皮 · Doupi
 
 **Software Engineering Undergraduate · Full-Stack Developer · Multi-Agent Systems Builder**
 
